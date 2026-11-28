@@ -1,0 +1,4 @@
+Version: 4.5.13
+Installer:
+- InstallerUrl: https://daou-prod-portal-update-center-repo.s3.ap-northeast-2.amazonaws.com/4.5.13/DaouMessenger%204.0%20Setup%204.5.13.exe
+Locale: []
